@@ -13,6 +13,7 @@ In this session, I called an assembly function from a C program, simulated it us
 6. [Running on PicoRV32](#6-running-on-picorv32)
 7. [Overall Learning](#7-overall-learning)
 8. [Conclusion](#8-conclusion)
+   
 
 ## 1. Objective
 The main objective of Day 2 was to understand how a C program passes values to an assembly function through registers.
